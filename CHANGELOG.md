@@ -2,7 +2,7 @@
 
 <!-- version list -->
 
-## Unreleased
+## v0.69.0rc1+bsrc.1 (fork prerelease)
 
 - **client**: Expose the login ban source (`BSRC`) on `LoginResponse` and
   `AccountBannedError` and select the client's ban message from cached texts.

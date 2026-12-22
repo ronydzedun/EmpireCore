@@ -354,7 +354,7 @@ wheels = [
 
 [[package]]
 name = "empire-core"
-version = "0.68.0"
+version = "0.69.0rc1+bsrc.1"
 source = { editable = "." }
 dependencies = [
     { name = "pydantic" },
